@@ -43,4 +43,4 @@ while True:
     elif op == "/":
         print(f"\nO resultado da operação [{a} / {b} = {dividir(a,b)}]")
     else:
-        print("Erro: Digite uma operação das opções dentro dos colchetes")
+        print("Erro: Digite uma operação das opções dentro dos colchetes") 
